@@ -1,17 +1,34 @@
 # PixelSpriteEditor
-A simple Qt-based Sprite Editor supporting pixel editing, color selection, undo/redo, and file export. Built for CS3505 using MVC architecture.
 
-✨ Features
-Pixel-by-pixel drawing
-Color palette & color picker
-Grid-based canvas
-Save & load sprite files
-Undo/redo functionality
-Adjustable canvas size
-Clean MVC architecture
+A Qt-based sprite editor for drawing pixel art and previewing it as an animation, built with an MVC architecture.
 
-📁 Project Structure
-```bash
+Built as a group project for CS 3505 at the University of Utah.
+
+> This repository is a project showcase and does not contain the source code.
+
+### 📸 Sprite Editor UI
+
+<img width="1919" height="1006" alt="Sprite editor with a smiley face on the canvas, color choices on the left and animation frames on the right" src="https://github.com/user-attachments/assets/c3f27f81-5fc7-4ffc-8fe3-26891a4fa2a5" />
+
+## ✨ Features
+
+**Drawing**
+- Pixel-by-pixel drawing with a brush and eraser
+- Color palette and custom color picker
+- Grid-based canvas with adjustable size
+- Undo and redo
+
+**Animation**
+- Add and delete frames
+- Playback preview with adjustable frames per second
+- Onion skin overlay for lining up one frame with the next
+
+**Files**
+- Save and load sprites as JSON
+
+## 📁 Project structure
+
+```text
 /src
     main.cpp
     canvas.cpp / .h
@@ -22,22 +39,14 @@ Clean MVC architecture
     icons, colors, UI files
 ```
 
-🚀 How to Build
-qmake
-make
-./SpriteEditor
+## 🧪 Tests
 
-🧪 Tests
-Includes unit tests for:
-Canvas behavior
-Drawing operations
-Undo/redo
-Color selection
+Unit tests cover:
+- Canvas behavior
+- Drawing operations
+- Undo and redo
+- Color selection
 
-### 📸 Sprite Editor UI
-Below is a screenshot of the Sprite Editor interface: 
-<img width="1919" height="1006" alt="Screenshot 2025-11-14 234803" src="https://github.com/user-attachments/assets/c3f27f81-5fc7-4ffc-8fe3-26891a4fa2a5" />
+## 🛠️ Built with
 
-📜 License
-This project is licensed under the MIT License.
-See the LICENSE file for details.
+C++ and Qt
